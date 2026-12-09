@@ -1,20 +1,20 @@
 {
-  "name": "splitio_client",
-  "package": "splitio_client",
-  "version": "1.0.0",
-  "title": "مكتبة splitio_client — مكتبة splitio للغة APL للغة APL",
-  "description": "مكتبة splitio للغة APL. كلمات عربية للغة APL تلف حزمة splitio.",
-  "entry": "splitio_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "splitio_client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "splitio_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-splitio_client"
+ "name": "splitio_client",
+ "package": "splitio_client",
+ "version": "1.0.0",
+ "title": "مكتبة splitio_client للغة APL",
+ "description": "مكتبة splitio للغة APL. كلمات عربية للغة APL تلف حزمة splitio.",
+ "entry": "splitio_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "splitio_client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "splitio_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-splitio_client"
 }
